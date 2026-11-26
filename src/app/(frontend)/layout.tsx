@@ -18,7 +18,7 @@ const indexable = process.env.SITE_INDEXABLE === 'true'
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { template: `%s | ${SITE_NAME}`, default: SITE_NAME },
-  description: 'Inkoopcollectief voor schoolbesturen in het primair onderwijs.',
+  description: 'Inkoopcollectief voor schoolbesturen in het primair en voortgezet onderwijs.',
   robots: indexable ? { index: true, follow: true } : { index: false, follow: false },
   icons: { icon: '/favicon.svg' },
 }

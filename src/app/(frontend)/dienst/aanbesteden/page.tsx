@@ -22,13 +22,13 @@ const PUNTEN = [
     icon: <Users />,
     tile: '',
     title: 'Aanbestedingscollectief',
-    text: 'Via het collectief besteedt u kosteloos en flexibel aan voor onderwijsgerelateerde vraagstukken.',
+    text: 'Via het collectief besteedt u flexibel aan voor onderwijsgerelateerde vraagstukken.',
   },
   {
     icon: <School />,
     tile: 'icon-tile--blauw',
-    title: 'Wensen per school',
-    text: 'Wij inventariseren per school wat er nodig is. U kunt specifieke wensen per school aangeven.',
+    title: 'Uw wensen in kaart',
+    text: 'Wij inventariseren wat er nodig is. Waar de aanbesteding daarom vraagt, nemen we de wensen per school mee.',
   },
   {
     icon: <ShieldCheck />,
@@ -40,8 +40,8 @@ const PUNTEN = [
 
 const STAPPEN = [
   {
-    title: 'Inventarisatie per school',
-    text: 'Wij brengen per school in kaart wat er nodig is bij de aanbesteding, inclusief specifieke wensen.',
+    title: 'Inventarisatie',
+    text: 'Wij brengen in kaart wat er nodig is bij de aanbesteding, inclusief uw specifieke wensen.',
   },
   {
     title: 'Keuze van de procedure',
@@ -119,7 +119,7 @@ export default async function AanbestedenPage() {
               graag voor u uit handen.
             </p>
             <VoorWie>
-              Schoolbesturen in het primair onderwijs die een aanbesteding rechtmatig willen laten verlopen en het werk
+              Schoolbesturen in het primair en voortgezet onderwijs die een aanbesteding rechtmatig willen laten verlopen en het werk
               uit handen willen geven.
             </VoorWie>
           </div>

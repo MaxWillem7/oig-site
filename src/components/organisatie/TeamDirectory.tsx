@@ -12,8 +12,6 @@ export type DirectoryPerson = {
   card: ReactNode
 }
 
-export type DirectoryGroup = { value: string; label: string; people: DirectoryPerson[] }
-
 const plain = (v: string) =>
   v
     .normalize('NFD')
@@ -22,29 +20,19 @@ const plain = (v: string) =>
     .trim()
 
 /**
- * Teamlijst met zoekveld en filterknoppen per groep. De kaarten komen van de server; zonder JavaScript staat
- * gewoon iedereen er en blijft de zoekbalk verborgen.
+ * Teamlijst met een zoekveld op naam of functie, in de volgorde uit het CMS. De kaarten komen van de server; zonder
+ * JavaScript staat gewoon iedereen er en blijft de zoekbalk verborgen.
  */
-export function TeamDirectory({ groups, empty }: { groups: DirectoryGroup[]; empty: ReactNode }) {
+export function TeamDirectory({ people, empty }: { people: DirectoryPerson[]; empty: ReactNode }) {
   const [query, setQuery] = useState('')
-  const [active, setActive] = useState('alle')
   const inputId = useId()
 
   const q = plain(query)
   const words = q ? q.split(/\s+/) : []
-  const shown = groups
-    .filter((g) => active === 'alle' || g.value === active)
-    .map((g) => ({
-      ...g,
-      people: g.people.filter((p) => {
-        const text = plain(p.text)
-        return words.every((w) => text.includes(w))
-      }),
-    }))
-    .filter((g) => g.people.length > 0)
-
-  const total = groups.reduce((n, g) => n + g.people.length, 0)
-  const found = shown.reduce((n, g) => n + g.people.length, 0)
+  const shown = people.filter((p) => {
+    const text = plain(p.text)
+    return words.every((w) => text.includes(w))
+  })
 
   return (
     <div className={s.directory}>
@@ -62,45 +50,24 @@ export function TeamDirectory({ groups, empty }: { groups: DirectoryGroup[]; emp
             enterKeyHint="search"
           />
         </label>
-        <div className={s.chips} role="group" aria-label="Toon een groep">
-          <button type="button" className={s.chip} aria-pressed={active === 'alle'} onClick={() => setActive('alle')}>
-            Iedereen ({total})
-          </button>
-          {groups.map((g) => (
-            <button
-              key={g.value}
-              type="button"
-              className={s.chip}
-              aria-pressed={active === g.value}
-              onClick={() => setActive(g.value)}
-            >
-              {g.label}
-            </button>
-          ))}
-        </div>
+        <p className={s.aantal} aria-hidden>
+          {q ? `${shown.length} van ${people.length}` : people.length} collega&apos;s
+        </p>
       </div>
 
       <p className="sr-only" role="status">
-        {q || active !== 'alle' ? `${found} ${found === 1 ? 'collega' : "collega's"} gevonden` : ''}
+        {q ? `${shown.length} ${shown.length === 1 ? 'collega' : "collega's"} gevonden` : ''}
       </p>
 
-      {shown.map((g) => (
-        <section key={g.value} className={s.groep} id={g.value} aria-labelledby={`groep-${g.value}`}>
-          <div className={s.groepKop}>
-            <h2 id={`groep-${g.value}`}>{g.label}</h2>
-            <span>
-              {g.people.length} {g.people.length === 1 ? 'collega' : "collega's"}
-            </span>
-          </div>
-          <ul className={s.leden}>
-            {g.people.map((p) => (
-              <li key={p.id}>{p.card}</li>
-            ))}
-          </ul>
-        </section>
-      ))}
-
-      {found === 0 && <p className={s.leeg}>{empty}</p>}
+      {shown.length > 0 ? (
+        <ul className={s.leden}>
+          {shown.map((p) => (
+            <li key={p.id}>{p.card}</li>
+          ))}
+        </ul>
+      ) : (
+        <p className={s.leeg}>{empty}</p>
+      )}
     </div>
   )
 }

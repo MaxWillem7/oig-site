@@ -20,7 +20,7 @@ export function Footer({ contact }: { contact: SiteSettings['contact'] }) {
             <Link href="/" aria-label="Onderwijs Inkoop Groep, naar de homepage">
               <Image src="/logo.svg" alt="" width={156} height={60} />
             </Link>
-            <p className={s.tagline}>Inkoopcollectief voor schoolbesturen in het primair onderwijs.</p>
+            <p className={s.tagline}>Inkoopcollectief voor schoolbesturen in het primair en voortgezet onderwijs.</p>
             <address className={s.address}>
               <a href={tel(contact.phone)}>{contact.phone}</a>
               <a href={`mailto:${contact.email}`}>{contact.email}</a>

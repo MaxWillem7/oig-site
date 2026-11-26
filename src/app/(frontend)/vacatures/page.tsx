@@ -13,7 +13,7 @@ export const generateMetadata = () => pageMetadata('/vacatures/')
 const ZOEKEN = [
   'Uitgesproken teamspelers zijn',
   'Een analytische inslag hebben en goed kunnen rekenen',
-  'Een hbo-opleiding hebben afgerond',
+  'Hbo werk- en denkniveau hebben',
   'In een straal van 40 kilometer rond Zeewolde wonen',
 ]
 

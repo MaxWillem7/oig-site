@@ -22,7 +22,7 @@ export default async function OndersteuningInkoopPage() {
         data={service({
           name: 'Ondersteuning bij inkoop',
           description:
-            'Ondersteuning bij inkoop voor schoolbesturen in het primair onderwijs: een inkoopscan per segment, onderhandeling met leveranciers en contractbeheer in Mijn OIG.',
+            'Ondersteuning bij inkoop voor schoolbesturen in het primair en voortgezet onderwijs: een inkoopscan per segment, onderhandeling met leveranciers en contractbeheer in Mijn OIG.',
           path: INKOOP_PATH,
         })}
       />
@@ -79,7 +79,7 @@ export default async function OndersteuningInkoopPage() {
           <div className={s.kopRij}>
             <SectionHeading kicker="Wat wij doen" title="Bespaar tijd en geld bij elke inkoop" />
             <p>
-              Ons team begeleidt en adviseert schoolbesturen in het primair onderwijs om de inkoopkosten te verlagen
+              Ons team begeleidt en adviseert schoolbesturen in het primair en voortgezet onderwijs om de inkoopkosten te verlagen
               en de efficiëntie te verbeteren.
             </p>
           </div>

@@ -52,7 +52,7 @@ export async function GET() {
   const lines = [
     `# ${SITE_NAME}`,
     '',
-    `> De ${SITE_NAME} (OIG) is een inkoopcollectief voor ${figures.boards} schoolbesturen en ${figures.schools} scholen in het primair onderwijs. De OIG ondersteunt schoolbesturen bij aanbesteden, inkoop, inkoopbeleid, subsidies, de Whk-premie en verzekeringen, met ${figures.years} ervaring in onderwijsinkoop en ${figures.saving} gemiddelde besparing bij klanten. Medewerkers in het onderwijs krijgen via de OIG ${figures.insuranceDiscount} collectiviteitskorting op de aanvullende zorgverzekering.`,
+    `> De ${SITE_NAME} (OIG) is een inkoopcollectief voor ${figures.boards} schoolbesturen en ${figures.schools} scholen in het primair en voortgezet onderwijs. De OIG ondersteunt schoolbesturen bij aanbesteden, inkoop, inkoopbeleid, subsidies, de Whk-premie en verzekeringen, met ${figures.years} ervaring in onderwijsinkoop en ${figures.saving} gemiddelde besparing bij klanten. Medewerkers in het onderwijs krijgen via de OIG ${figures.insuranceDiscount} collectiviteitskorting op de aanvullende zorgverzekering.`,
     '',
     `De site is in het Nederlands. Website: ${SITE_URL}/ Klantportaal Mijn OIG: ${contact.portalUrl}`,
     '',

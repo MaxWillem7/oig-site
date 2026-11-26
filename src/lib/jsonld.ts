@@ -17,7 +17,7 @@ export const organization = (c: SiteSettings['contact']) => ({
   alternateName: 'OIG',
   url: `${BASE}/`,
   logo: `${BASE}/logo.svg`,
-  description: 'Inkoopcollectief voor schoolbesturen in het primair onderwijs.',
+  description: 'Inkoopcollectief voor schoolbesturen in het primair en voortgezet onderwijs.',
   telephone: tel(c.phone),
   email: c.email,
   address: {
@@ -71,7 +71,7 @@ export const service = (s: { name: string; description: string; path: string; au
   url: `${BASE}${s.path}`,
   provider: { '@id': ORG_ID },
   areaServed: { '@type': 'Country', name: 'Nederland' },
-  audience: { '@type': 'Audience', audienceType: s.audience ?? 'Schoolbesturen in het primair onderwijs' },
+  audience: { '@type': 'Audience', audienceType: s.audience ?? 'Schoolbesturen in het primair en voortgezet onderwijs' },
 })
 
 export const jobPosting = (

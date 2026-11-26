@@ -137,7 +137,7 @@ export default async function SubsidiedeskPage() {
               Wij zoeken uit welke subsidies geschikt zijn voor uw scholen.
             </p>
             <VoorWie>
-              Schoolbesturen in het primair onderwijs die subsidiekansen willen benutten en daar zelf geen kostbare tijd
+              Schoolbesturen in het primair en voortgezet onderwijs die subsidiekansen willen benutten en daar zelf geen kostbare tijd
               aan willen besteden.
             </VoorWie>
           </div>

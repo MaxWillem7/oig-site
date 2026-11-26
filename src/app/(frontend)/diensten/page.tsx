@@ -32,7 +32,7 @@ export default async function DienstenPage() {
       href: '/dienst/aanbesteden/',
       icon: <FileCheck />,
       tile: 'icon-tile--groen',
-      text: 'Wij begeleiden Europese en meervoudig onderhandse aanbestedingen. Via het aanbestedingscollectief besteedt u kosteloos en flexibel aan voor onderwijsgerelateerde vraagstukken.',
+      text: 'Wij begeleiden Europese en meervoudig onderhandse aanbestedingen. Via het aanbestedingscollectief besteedt u flexibel aan voor onderwijsgerelateerde vraagstukken.',
       link: 'Meer over aanbesteden',
     },
     {
@@ -141,7 +141,7 @@ export default async function DienstenPage() {
           <KopRij
             kicker="Voor uw bestuur"
             title="Zes diensten, u kiest wat u nodig heeft"
-            lead="Van inkoopscan en aanbesteding tot subsidie en premie. Voor schoolbesturen in het primair onderwijs."
+            lead="Van inkoopscan en aanbesteding tot subsidie en premie. Voor schoolbesturen in het primair en voortgezet onderwijs."
           />
           <ul className="grid-3">
             {kaarten.map((k) => (

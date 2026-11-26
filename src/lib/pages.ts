@@ -3,20 +3,22 @@
  * Bron van titel en omschrijving: de paginaverslagen van 16 oktober 2026 (Ahrefs en Search Console).
  * Het CMS (Pagina's (SEO)) kan titel en omschrijving per pagina overschrijven.
  */
+import { segments } from '@/components/inkoop/content'
+
 export type PageInfo = { name: string; title: string; description: string; noindex?: boolean }
 
 export const PAGES = {
   '/': {
     name: 'Home',
-    title: 'Onderwijs Inkoop Groep | Inkoopcollectief voor het PO',
+    title: 'Onderwijs Inkoop Groep | Inkoopcollectief voor het onderwijs',
     description:
-      'Inkoopcollectief voor 400+ schoolbesturen in het primair onderwijs. Aanbesteden, inkoop, Premiedesk en subsidies. Meer budget voor het onderwijs.',
+      'Inkoopcollectief voor 400+ schoolbesturen in het primair en voortgezet onderwijs. Aanbesteden, inkoop, Premiedesk en subsidies. Meer budget voor het onderwijs.',
   },
   '/diensten/': {
     name: 'Diensten',
     title: 'Diensten voor schoolbesturen | Onderwijs Inkoop Groep',
     description:
-      'Aanbesteden, inkoop, inkoopbeleid, subsidie, Whk-premie en verzekeringen: alle diensten van de Onderwijs Inkoop Groep voor schoolbesturen in het PO.',
+      'Aanbesteden, inkoop, inkoopbeleid, subsidie, Whk-premie en verzekeringen: alle diensten van de Onderwijs Inkoop Groep voor schoolbesturen in het PO en VO.',
   },
   '/dienst/aanbesteden/': {
     name: 'Aanbesteden',
@@ -40,7 +42,7 @@ export const PAGES = {
     name: 'Inkoopsegmenten',
     title: 'Inkoopsegmenten en schoolmeubilair aanbesteden | OIG',
     description:
-      'Bekijk de 15 inkoopsegmenten van de OIG en de gemiddelde besparing per segment. Schoolmeubilair aanbesteden via ons dynamisch aankoopsysteem.',
+      `Bekijk de ${segments.length} inkoopsegmenten van de OIG en de gemiddelde besparing per segment. Schoolmeubilair aanbesteden via ons dynamisch aankoopsysteem.`,
   },
   '/dienst/premiedesk/': {
     name: 'Premiedesk',
@@ -64,7 +66,7 @@ export const PAGES = {
     name: 'Fietsplan onderwijs',
     title: 'Fietsplan in het onderwijs: zo werkt de leasefiets | OIG',
     description:
-      'Een fietsplan voor medewerkers in het onderwijs: hoe de leasefiets werkt, de voordelen en de gratis whitepaper. Voor schoolbesturen in het PO.',
+      'Een fietsplan voor medewerkers in het onderwijs: hoe de leasefiets werkt, de voordelen en de gratis whitepaper. Voor schoolbesturen in het PO en VO.',
   },
   '/whitepapers/': {
     name: 'Whitepapers',
@@ -76,7 +78,7 @@ export const PAGES = {
     name: 'Whitepaper kopieerapparatuur',
     title: 'Printers en kopieerapparatuur aanschaffen: whitepaper | OIG',
     description:
-      'Voorkom verborgen kosten in printer- en kopieercontracten. Gratis whitepaper met zeven inzichten voor schoolbesturen in het primair onderwijs.',
+      'Voorkom verborgen kosten in printer- en kopieercontracten. Gratis whitepaper met zeven inzichten voor schoolbesturen in het primair en voortgezet onderwijs.',
   },
   '/lp/meubilair/': {
     name: 'Whitepaper schoolmeubilair',
@@ -100,7 +102,7 @@ export const PAGES = {
     name: 'Over ons',
     title: 'Over ons | Onderwijs Inkoop Groep',
     description:
-      'De Onderwijs Inkoop Groep ondersteunt 400+ schoolbesturen in het primair onderwijs bij inkoop en aanbesteden. Lees onze missie, visie en waarden.',
+      'De Onderwijs Inkoop Groep ondersteunt 400+ schoolbesturen in het primair en voortgezet onderwijs bij inkoop en aanbesteden. Lees onze missie, visie en waarden.',
   },
   '/ons-team/': {
     name: 'Ons team',
@@ -112,7 +114,7 @@ export const PAGES = {
     name: 'Referenties',
     title: 'Referenties van schoolbesturen | Onderwijs Inkoop Groep',
     description:
-      'Lees hoe schoolbesturen in het primair onderwijs de samenwerking met de Onderwijs Inkoop Groep ervaren: ervaringen van bestuurders en controllers.',
+      'Lees hoe schoolbesturen in het primair en voortgezet onderwijs de samenwerking met de Onderwijs Inkoop Groep ervaren: ervaringen van bestuurders en controllers.',
   },
   '/partners/': {
     name: 'Partners',

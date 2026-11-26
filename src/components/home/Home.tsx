@@ -11,7 +11,7 @@ import {
   ShoppingCart,
 } from 'lucide-react'
 import type { ReactNode } from 'react'
-import { Avatar, CtaBand } from '@/components/Blocks'
+import { Avatar, CtaBand, Photo } from '@/components/Blocks'
 import { Arrow, External } from '@/components/Icons'
 import { getSettings, getTeam, getVacancies, media } from '@/lib/cms'
 import { inSeason } from '@/lib/seizoen'
@@ -132,6 +132,18 @@ export async function Home() {
             })}
           </ul>
         </div>
+        <div className="container">
+          <Photo
+            img={{
+              url: '/beeld/home/oig-119.jpg',
+              alt: 'Adviseurs van de Onderwijs Inkoop Groep lachen samen aan de vergadertafel op kantoor',
+              focus: '55% 58%',
+            }}
+            ratio="auto"
+            className={s.heroFoto}
+            sizes="(min-width: 1340px) 1240px, calc(100vw - 32px)"
+          />
+        </div>
       </section>
 
       {/* 2. Diensten */}
@@ -169,7 +181,7 @@ export async function Home() {
             <p className="kicker">Het collectief</p>
             <h2 className="h2">Krachtig inkopen, meer budget voor het onderwijs</h2>
             <p>
-              Al {figures.years} helpt de Onderwijs Inkoop Groep scholen in het primair onderwijs
+              Al {figures.years} helpt de Onderwijs Inkoop Groep scholen in het primair en voortgezet onderwijs
               met besparen. Het resultaat: minder geld dat uit het onderwijs stroomt, dus meer
               budget voor leerkrachten, boeken, schoolpleinen en alles wat nodig is voor beter
               onderwijs.
@@ -182,7 +194,7 @@ export async function Home() {
             </div>
             <div>
               <dd>{figures.schools}</dd>
-              <dt>scholen in het primair onderwijs</dt>
+              <dt>scholen in het primair en voortgezet onderwijs</dt>
             </div>
             <div>
               <dd className={s.statAccent}>{figures.saving}</dd>

@@ -80,7 +80,7 @@ export const LANDINGS: Record<LandingContent['slug'], LandingContent> = {
       },
     },
     audience: {
-      title: 'Voor schoolbesturen in het primair onderwijs die een print- of kopieercontract afsluiten of verlengen',
+      title: 'Voor schoolbesturen in het primair en voortgezet onderwijs die een print- of kopieercontract afsluiten of verlengen',
       points: [
         'U staat op het punt een nieuwe overeenkomst af te sluiten',
         'Uw huidige contract loopt af en u wilt op tijd opzeggen',
@@ -147,7 +147,7 @@ export const LANDINGS: Record<LandingContent['slug'], LandingContent> = {
       },
     },
     audience: {
-      title: 'Voor schoolbesturen in het primair onderwijs die nieuw schoolmeubilair willen aanschaffen',
+      title: 'Voor schoolbesturen in het primair en voortgezet onderwijs die nieuw schoolmeubilair willen aanschaffen',
       points: [
         'U vraagt zich af of u de aanschaf Europees moet aanbesteden',
         'U wilt weten wat er bij een aanbesteding komt kijken en waar u begint',
@@ -217,7 +217,7 @@ export const LANDINGS: Record<LandingContent['slug'], LandingContent> = {
       },
     },
     audience: {
-      title: 'Voor schoolbesturen in het primair onderwijs die hun schoonmaak (opnieuw) willen aanbesteden',
+      title: 'Voor schoolbesturen in het primair en voortgezet onderwijs die hun schoonmaak (opnieuw) willen aanbesteden',
       points: [
         'U wilt zaken doen met lokale schoonmaakbedrijven, maar moet Europees aanbesteden',
         'U wilt dat elke school inspraak heeft in de keuze van het schoonmaakbedrijf',

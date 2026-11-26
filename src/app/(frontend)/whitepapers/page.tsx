@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { CtaBand, PageHero } from '@/components/Blocks'
+import { CtaBand, PageHero, Photo } from '@/components/Blocks'
 import { Arrow } from '@/components/Icons'
 import { JsonLd } from '@/components/JsonLd'
 import { OVERVIEW, type OverviewCard } from '@/components/whitepapers/content'
@@ -31,7 +31,9 @@ async function getCards(): Promise<OverviewCard[]> {
       title: d.title,
       text: d.summary || '',
       linkLabel: 'Naar de whitepaper',
-      cover: image ? { url: image.url, alt: image.alt || `Voorkant whitepaper ${d.title}` } : { url: '', alt: '' },
+      cover: image
+        ? { url: image.url, alt: image.alt || `Voorkant whitepaper ${d.title}` }
+        : { url: '', alt: '' },
     }
   })
 }
@@ -71,19 +73,31 @@ export default async function WhitepapersPage() {
         }
         lead="Praktische kennis voor schoolbesturen over schoonmaak, schoolmeubilair, kopieerapparatuur en de leasefiets. Kies de whitepaper die bij uw vraag past."
         aside={
-          <div className={s.advies}>
-            <p className={s.adviesKop}>Liever direct advies?</p>
-            <p>
-              Bel{' '}
-              <a href={telHref(contact.phone)} className="link">
-                {contact.phone}
-              </a>{' '}
-              of{' '}
-              <Link href="/contact/" className="link">
-                plan een kennismaking
-              </Link>{' '}
-              met een van onze adviseurs.
-            </p>
+          <div className={s.heroAside}>
+            <Photo
+              img={{
+                url: '/beeld/whitepapers/oig-121.jpg',
+                alt: 'Twee adviseurs van de Onderwijs Inkoop Groep bespreken een schets op het grote scherm in de vergaderruimte',
+                focus: '45% 50%',
+              }}
+              ratio="4 / 3"
+              sizes="(min-width: 1000px) 480px, 100vw"
+              priority
+            />
+            <div className={s.advies}>
+              <p className={s.adviesKop}>Liever direct advies?</p>
+              <p>
+                Bel{' '}
+                <a href={telHref(contact.phone)} className="link">
+                  {contact.phone}
+                </a>{' '}
+                of{' '}
+                <Link href="/contact/" className="link">
+                  plan een kennismaking
+                </Link>{' '}
+                met een van onze adviseurs.
+              </p>
+            </div>
           </div>
         }
       />

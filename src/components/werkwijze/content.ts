@@ -14,7 +14,7 @@ export const STEPS: Step[] = [
   {
     title: 'Kennismaking met alle betrokkenen',
     text: 'Relatie en vertrouwen zijn de basis van onze samenwerking. Voordat we aan de slag gaan, maken we persoonlijk kennis met alle betrokkenen binnen uw organisatie. Die stap is volgens ons essentieel voor een succesvolle samenwerking.',
-    photo: { url: foto('110'), alt: 'Adviseur van de Onderwijs Inkoop Groep belt lachend in een overlegruimte', focus: '70% 40%' },
+    photo: { url: foto('124'), alt: 'Adviseurs van de Onderwijs Inkoop Groep in gesprek aan de vergadertafel', focus: '30% 50%' },
   },
   {
     title: 'Scan van de inkoop',
@@ -44,7 +44,7 @@ export const STEPS: Step[] = [
   {
     title: 'Borging',
     text: 'De nieuwe inkoopafspraken worden vastgelegd. Wij leveren de nieuwe contracten of addenda aan en houden zicht op de ondertekening. De overeenkomsten worden opgeslagen in ons systeem, waar u met uw eigen inloggegevens altijd de actuele contracten inziet. De jaarlijkse indexatie en de einddata houden wij voor u in de gaten, zodat we op tijd kunnen inspelen op ontwikkelingen.',
-    photo: { url: foto('116'), alt: "Drie collega's overleggen bij een bureau met beeldschermen", focus: '60% 45%' },
+    photo: { url: foto('048'), alt: 'Rustige zithoek met fauteuil en planten op het kantoor van de Onderwijs Inkoop Groep', focus: '50% 60%' },
     portal: true,
   },
 ]

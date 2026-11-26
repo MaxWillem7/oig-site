@@ -22,10 +22,25 @@
   color: var(--tekst);
 }
 
+/* Foto met daaronder, half eroverheen, het adviesblokje */
+.heroAside {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
 @media (min-width: 1000px) {
+  .heroAside {
+    position: relative;
+    padding-bottom: 56px;
+  }
+
   .advies {
+    position: absolute;
+    left: -40px;
+    bottom: 0;
     max-width: 320px;
-    margin-left: auto;
+    box-shadow: 0 12px 32px rgb(0 0 0 / 0.08);
   }
 }
 

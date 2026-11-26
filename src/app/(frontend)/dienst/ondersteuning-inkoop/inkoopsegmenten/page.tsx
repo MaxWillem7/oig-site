@@ -145,12 +145,15 @@ export default async function InkoopsegmentenPage() {
         </div>
       </section>
 
-      {/* Kennis per segment */}
-      <section className="section section--creme">
+      {/* Vragen direct onder het schoolmeubilair; creme tussen blauw en de witte kennissectie */}
+      <FaqSection page="inkoopsegmenten" tone="creme" title="Vragen over schoolmeubilair" />
+
+      {/* Kennis per segment (wit, zodat hij niet op de creme contactsectie aansluit) */}
+      <section className="section">
         <div className="container">
           <SectionHeading kicker="Kennis" title="Verdiep u in een segment" />
           <div className="grid-3">
-            <article className={`card ${s.kaart}`}>
+            <article className={`card ${s.kaartRand}`}>
               <h3>Schoonmaakdiensten aanbesteden</h3>
               <p>
                 Eenvoudig inzicht in de kosten en toegang tot kwalitatief uitstekende bedrijven, via ons eigen
@@ -160,18 +163,18 @@ export default async function InkoopsegmentenPage() {
                 Whitepaper schoonmaak <Arrow />
               </Link>
             </article>
-            <article className={`card ${s.kaart}`}>
+            <article className={`card ${s.kaartRand}`}>
               <h3>Printers en kopieerapparatuur</h3>
               <p>Zeven inzichten die u helpen om verborgen kosten van printer- en kopieercontracten te voorkomen.</p>
               <Link href="/lp/kopieerapparaat/" className={`textlink ${s.onder}`}>
                 Whitepaper kopieerapparatuur <Arrow />
               </Link>
             </article>
-            <article className={`card ${s.kaart}`}>
+            <article className={`card ${s.kaartRand}`}>
               <h3>Fietsplan voor medewerkers</h3>
               <p>
-                Met onze leasefietsregeling leaset u eenvoudig en voordelig fietsen voor uw medewerkers: een duurzaam
-                en gezond alternatief voor woon-werkverkeer.
+                Met onze leasefietsregeling leaset u eenvoudig en voordelig fietsen voor uw medewerkers, buiten de
+                werkkostenregeling: een duurzaam en gezond alternatief voor woon-werkverkeer.
               </p>
               <Link href="/fietsplan-onderwijs/" className={`textlink ${s.onder}`}>
                 Fietsplan in het onderwijs <Arrow />
@@ -181,7 +184,6 @@ export default async function InkoopsegmentenPage() {
         </div>
       </section>
 
-      <FaqSection page="inkoopsegmenten" title="Vragen over schoolmeubilair" />
       <ContactSection />
       <CtaBand />
     </>

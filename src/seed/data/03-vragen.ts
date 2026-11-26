@@ -46,8 +46,8 @@ export const FAQS: Record<Page, [question: string, answer: string][]> = {
 
   subsidiedesk: [
     [
-      'Wat doet een subsidiedesk voor schoolbesturen?',
-      'Een subsidiedesk biedt gespecialiseerde ondersteuning bij het vinden, aanvragen en verantwoorden van subsidies. Dit omvat advies over geschikte subsidies, het begeleiden van de aanvraag en het bewaken van deadlines en rapportages.',
+      'Wat doet de Subsidiedesk voor schoolbesturen?',
+      'De Subsidiedesk biedt gespecialiseerde ondersteuning bij het vinden, aanvragen en verantwoorden van subsidies. Dit omvat advies over geschikte subsidies, het begeleiden van de aanvraag en het bewaken van deadlines en rapportages.',
     ],
     [
       'Welke subsidies zijn er voor scholen?',
@@ -70,8 +70,8 @@ export const FAQS: Record<Page, [question: string, answer: string][]> = {
       'Wij nemen het volledige subsidieproces over, zodat uw scholen zich kunnen richten op hun kerntaken. Dat bespaart administratieve tijd en verkleint de kans op fouten in aanvragen.',
     ],
     [
-      'Waarom een subsidiedesk inschakelen?',
-      'Een subsidiedesk heeft gespecialiseerde kennis van wet- en regelgeving rondom subsidies en weet welke subsidies relevant zijn. Dat verhoogt de kans op een succesvolle aanvraag en zorgt ervoor dat scholen optimaal profiteren van beschikbare middelen.',
+      'Waarom de Subsidiedesk inschakelen?',
+      'De Subsidiedesk heeft gespecialiseerde kennis van wet- en regelgeving rondom subsidies en weet welke subsidies relevant zijn. Dat verhoogt de kans op een succesvolle aanvraag en zorgt ervoor dat scholen optimaal profiteren van beschikbare middelen.',
     ],
   ],
 

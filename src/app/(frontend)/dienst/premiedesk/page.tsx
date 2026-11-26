@@ -102,7 +102,7 @@ export default function PremiedeskPage() {
             Besparen op uw <span className="wordblock">Whk-premie</span>
           </>
         }
-        lead="Als onderwijsorganisatie betaalt u jaarlijks een premie voor de Werkhervattingskas (Whk), bestaande uit de WGA-premie en de ZW-premie. Dit is een aanzienlijke kostenpost. De OIG Premiedesk helpt u structureel te besparen op beide delen, zodat u meer budget overhoudt voor het onderwijs."
+        lead="Als onderwijsorganisatie betaalt u jaarlijks een premie voor de Werkhervattingskas (Whk), bestaande uit de WGA-premie en de ZW-premie. Dit is een aanzienlijke kostenpost. De OIG Premiedesk helpt u structureel te besparen op beide premies, zodat u meer budget overhoudt voor het onderwijs."
         aside={
           <Photo
             img={{
@@ -161,7 +161,7 @@ export default function PremiedeskPage() {
             </div>
             <div className={s.voorWie}>
               <p className="label">Voor wie</p>
-              <p>Voor schoolbesturen in het primair onderwijs die grip willen op hun Whk-premie.</p>
+              <p>Voor schoolbesturen in het primair en voortgezet onderwijs die grip willen op hun Whk-premie.</p>
             </div>
           </div>
           <div className="grid-2">

@@ -26,7 +26,7 @@ export async function WhitepaperLanding({ lp }: { lp: LandingContent }) {
 
   const cijfers = [
     { value: figures.boards, label: 'schoolbesturen in het collectief' },
-    { value: figures.schools, label: 'scholen in het primair onderwijs' },
+    { value: figures.schools, label: 'scholen in PO en VO' },
     { value: figures.years, label: 'ervaring met onderwijsinkoop' },
   ]
 

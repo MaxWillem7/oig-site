@@ -3,7 +3,7 @@ export type NavGroup = { label: string; href?: string; items?: NavItem[] }
 
 export const DIENSTEN: NavItem[] = [
   { label: 'Aanbesteden', href: '/dienst/aanbesteden/', description: 'Rechtmatig en zonder zorgen' },
-  { label: 'Ondersteuning bij inkoop', href: '/dienst/ondersteuning-inkoop/', description: 'Collectieve contracten, scherpe prijzen' },
+  { label: 'Ondersteuning bij inkoop', href: '/dienst/ondersteuning-inkoop/', description: 'Collectieve inkoopvoordelen' },
   { label: 'Inkoopsegmenten', href: '/dienst/ondersteuning-inkoop/inkoopsegmenten/', description: 'Van ICT en meubilair tot schoonmaak' },
   { label: 'Premiedesk', href: '/dienst/premiedesk/', description: 'Grip op uw Whk-premie' },
   { label: 'Subsidiedesk', href: '/dienst/subsidiedesk/', description: 'Vinden, aanvragen, verantwoorden' },

@@ -11,7 +11,7 @@ export const HERO_TILES = [
   {
     key: 'inkoop',
     title: 'Slim inkopen',
-    text: 'Collectieve contracten, scherpe prijzen',
+    text: 'Collectieve inkoopvoordelen',
     href: '/dienst/ondersteuning-inkoop/',
     tone: 'creme',
   },
@@ -48,7 +48,7 @@ export const SERVICES = [
   {
     key: 'aanbesteden',
     title: 'Aanbesteden',
-    text: 'Wij begeleiden uw Europese of meervoudig onderhandse aanbesteding, van de inventarisatie per school tot het beoordelen van de inschrijvingen. U voldoet aan de regelgeving en wij nemen het werk uit handen.',
+    text: 'Wij begeleiden uw Europese of meervoudig onderhandse aanbesteding, van de inventarisatie tot het beoordelen van de inschrijvingen. U voldoet aan de regelgeving en wij nemen het werk uit handen.',
     link: 'Meer over aanbesteden',
     href: '/dienst/aanbesteden/',
     tone: 'groen',

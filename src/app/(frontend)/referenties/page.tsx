@@ -87,7 +87,7 @@ export default function ReferentiesPage() {
               <p className="kicker">Ervaringen</p>
               <h2 className="h2">In hun eigen woorden</h2>
             </div>
-            <p className={s.kopTekst}>Ervaringen van schoolbesturen in het primair onderwijs. Lange citaten zijn ingekort.</p>
+            <p className={s.kopTekst}>Ervaringen van schoolbesturen in het primair en voortgezet onderwijs. Lange citaten zijn ingekort.</p>
           </div>
           <ul className={s.muur}>
             {REFERENTIES.map((ref) => (
