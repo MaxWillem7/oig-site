@@ -622,3 +622,34 @@ select {
     margin-block: 0 !important;
   }
 }
+
+/* Cookiebanner (vanilla-cookieconsent) in de huisstijl. `html #cc-main` wint van de eigen CSS van de banner,
+   ongeacht de laadvolgorde. Knoppen volgen .btn--primair en .btn--secundair. */
+html #cc-main {
+  --cc-font-family: var(--font);
+  --cc-modal-border-radius: var(--radius);
+  --cc-btn-border-radius: var(--radius-knop);
+  --cc-primary-color: var(--tekst);
+  --cc-secondary-color: var(--tekst-lead);
+  --cc-link-color: var(--oranje-tekst);
+  --cc-btn-primary-bg: var(--oranje);
+  --cc-btn-primary-color: var(--wit);
+  --cc-btn-primary-border-color: var(--oranje);
+  --cc-btn-primary-hover-bg: var(--oranje-hover);
+  --cc-btn-primary-hover-color: var(--wit);
+  --cc-btn-primary-hover-border-color: var(--oranje-hover);
+  --cc-btn-secondary-bg: var(--wit);
+  --cc-btn-secondary-color: var(--oranje-tekst);
+  --cc-btn-secondary-border-color: var(--oranje);
+  --cc-btn-secondary-hover-bg: var(--creme);
+  --cc-btn-secondary-hover-color: var(--oranje-tekst);
+  --cc-btn-secondary-hover-border-color: var(--oranje-hover);
+  --cc-separator-border-color: var(--lijn);
+  --cc-toggle-on-bg: var(--groen);
+  --cc-cookie-category-block-bg: var(--grijs);
+  --cc-cookie-category-block-border: var(--lijn);
+}
+
+html #cc-main .cm {
+  border-top: 4px solid var(--oranje);
+}

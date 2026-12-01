@@ -7,6 +7,7 @@ import { Footer } from '@/components/Footer'
 import { Header } from '@/components/Header'
 import { JsonLd } from '@/components/JsonLd'
 import { getSettings, SITE_NAME, SITE_URL } from '@/lib/cms'
+import { consentScript } from '@/lib/consent-script'
 import { FEEDBACKLAAG } from '@/lib/feedbacklaag'
 import { organization, website } from '@/lib/jsonld'
 import '@/styles/globals.css'
@@ -14,6 +15,8 @@ import '@/styles/globals.css'
 import { fontVariables } from './fonts'
 
 const indexable = process.env.SITE_INDEXABLE === 'true'
+// Alleen een geldig container-ID komt in de pagina (leeg = geen GTM, de cookiebanner werkt dan gewoon)
+const GTM_ID = /^GTM-[A-Z0-9]+$/.test(process.env.NEXT_PUBLIC_GTM_ID ?? '') ? process.env.NEXT_PUBLIC_GTM_ID! : null
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -32,6 +35,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   return (
     <html lang="nl" className={fontVariables}>
       <head>
+        {/* Consent Mode-standaard moet vóór GTM en vóór alle andere scripts draaien: bovenaan houden */}
+        <script dangerouslySetInnerHTML={{ __html: consentScript(GTM_ID) }} />
         {/* Vaste tekst uit onze eigen code, geen invoer van bezoekers */}
         <script dangerouslySetInnerHTML={{ __html: FEEDBACKLAAG }} />
       </head>

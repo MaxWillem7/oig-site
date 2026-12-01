@@ -27,7 +27,7 @@ export default async function CookiebeleidPage() {
         </>
       }
       lead="Welke cookies deze website gebruikt, waarvoor, en hoe u uw keuze aanpast."
-      updated="12 november 2026"
+      updated="1 december 2026"
       toc={TOC}
       question="Vragen over cookies?"
     >
@@ -41,18 +41,19 @@ export default async function CookiebeleidPage() {
       <h2 id="uw-keuze">Uw keuze</h2>
       <p>
         Bij uw eerste bezoek vragen wij welke cookies u toestaat. U kunt alles accepteren, alleen het noodzakelijke
-        toestaan of per categorie kiezen. Zonder uw toestemming laden wij geen scripts voor statistieken of marketing.
+        toestaan of per categorie kiezen. Zonder uw toestemming worden er geen cookies voor statistieken geplaatst.
       </p>
       <p>
-        Uw keuze bewaren wij in de lokale opslag van uw browser, onder de naam <code>oig-cookies-v1</code>. Zo hoeven
-        wij de vraag niet bij elk bezoek opnieuw te stellen. U kunt uw keuze op elk moment aanpassen.
+        Uw keuze bewaren wij zes maanden in een cookie met de naam <code>cc_cookie</code>. Zo hoeven wij de vraag niet
+        bij elk bezoek opnieuw te stellen. U kunt uw keuze op elk moment aanpassen; trekt u uw toestemming in, dan
+        verwijderen wij de cookies voor statistieken.
       </p>
       <p className={s.knopRij}>
         <CookieSettingsButton className={`btn btn--secundair ${s.voorkeuren}`} />
       </p>
 
       <h2 id="categorieen">Welke cookies wij gebruiken</h2>
-      <p>Wij werken met drie categorieën. Alleen de eerste staat altijd aan.</p>
+      <p>Wij werken met twee categorieën. Alleen de eerste staat altijd aan.</p>
 
       <h3>Noodzakelijk</h3>
       <p>
@@ -62,16 +63,11 @@ export default async function CookiebeleidPage() {
 
       <h3>Statistieken</h3>
       <p>
-        Statistieken laten ons zien welke pagina&apos;s bezocht worden en waar bezoekers vastlopen. Alleen als u
-        hiervoor toestemming geeft, laden wij Google Tag Manager. Via Google Tag Manager werken op deze site Google
-        Analytics 4 en Microsoft Clarity. Deze diensten kunnen cookies in uw browser plaatsen.
+        Statistieken laten ons zien welke pagina&apos;s bezocht worden en waar bezoekers vastlopen. Hiervoor werken op
+        deze site Google Analytics 4 en Microsoft Clarity, via Google Tag Manager. Alleen als u hiervoor toestemming
+        geeft, plaatsen deze diensten cookies in uw browser.
       </p>
 
-      <h3>Marketing</h3>
-      <p>
-        Marketingcookies gebruiken wij voor het meten van advertenties. Alleen als u hiervoor toestemming geeft, geven
-        wij via Google Tag Manager door dat advertentiemeting is toegestaan.
-      </p>
 
       <div className="tabel-wrap">
         <table className={`tabel ${s.tabel}`}>
@@ -97,18 +93,13 @@ export default async function CookiebeleidPage() {
               <td>Google Tag Manager, Google Analytics 4, Microsoft Clarity</td>
               <td>Alleen met uw toestemming</td>
             </tr>
-            <tr>
-              <th scope="row">Marketing</th>
-              <td>Advertenties meten</td>
-              <td>Google Tag Manager</td>
-              <td>Alleen met uw toestemming</td>
-            </tr>
           </tbody>
         </table>
       </div>
       <p>
-        Geeft u voor geen van beide toestemming, dan wordt Google Tag Manager niet geladen. Uw keuze per categorie
-        geven wij door aan Google Tag Manager.
+        Google Tag Manager zelf plaatst geen cookies. Uw keuze geven wij via Google Consent Mode door aan Google Tag
+        Manager, zodat Google Analytics en Microsoft Clarity zich daaraan houden. Wij gebruiken geen cookies voor
+        advertenties of marketing.
       </p>
 
       <h2 id="browser">Cookies beheren in uw browser</h2>
@@ -118,7 +109,7 @@ export default async function CookiebeleidPage() {
         volgende bezoek opnieuw om uw keuze.
       </p>
       <p>
-        Het uitschakelen van cookies voor statistieken of marketing heeft geen invloed op de werking van de website.
+        Het uitschakelen van cookies voor statistieken heeft geen invloed op de werking van de website.
       </p>
 
       <h2 id="wijzigingen">Wijzigingen</h2>
