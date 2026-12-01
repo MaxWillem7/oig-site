@@ -26,6 +26,8 @@ Map `V` = `/Users/maxkoelewijn/Library/CloudStorage/GoogleDrive-max@digitaldudes
   `-125.jpg`; de live site gebruikt dezelfde nummers, bijv. `oig-086.jpg` is foto 086). Portretten:
   `.../photos (2)/Voorkeursfotos/`. Schoollogo's en overig: `K/OIG Traject 2024/Afbeeldingen/`. Open de map
   `Wachtwoorden` niet.
+  **Niet gebruiken** (oud-medewerker Joel in beeld, besluit Max 1 december 2026): shootfoto's 028, 029, 030, 049,
+  050, 079, 081, 093, 096, 109, 110, 111 en 112. `tests/geweerde-fotos.spec.ts` bewaakt dit.
 
 ## Regels voor inhoud
 

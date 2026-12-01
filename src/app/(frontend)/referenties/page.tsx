@@ -39,8 +39,9 @@ export default function ReferentiesPage() {
         aside={
           <Photo
             img={{
-              url: '/beeld/organisatie/oig-096.jpg',
-              alt: 'Team van de Onderwijs Inkoop Groep tijdens een presentatie',
+              url: '/beeld/organisatie/oig-097.jpg',
+              alt: 'Twee adviseurs van de Onderwijs Inkoop Groep lichten een vergelijking toe op een groot scherm',
+              focus: '35% 50%',
             }}
             ratio="520 / 440"
             priority

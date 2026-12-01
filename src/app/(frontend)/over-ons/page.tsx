@@ -118,9 +118,9 @@ export default async function OverOnsPage() {
             />
             <Photo
               img={{
-                url: '/beeld/organisatie/oig-093.jpg',
+                url: '/beeld/organisatie/oig-091.jpg',
                 alt: 'Het team van de Onderwijs Inkoop Groep volgt een presentatie op kantoor',
-                focus: '60% 50%',
+                focus: '50% 50%',
               }}
               ratio="auto"
               sizes="(min-width: 1000px) 270px, 50vw"

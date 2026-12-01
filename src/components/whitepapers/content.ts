@@ -74,9 +74,9 @@ export const LANDINGS: Record<LandingContent['slug'], LandingContent> = {
         'U leest waar de verborgen kosten zitten, waar u op let bij een nieuw contract en hoe u voorkomt dat uw organisatie jarenlang vastzit aan een te duur contract.',
       ],
       photo: {
-        url: '/beeld/whitepapers/oig-096.jpg',
-        alt: 'Team van de Onderwijs Inkoop Groep luistert naar een presentatie op kantoor',
-        focus: '50% 40%',
+        url: '/beeld/whitepapers/oig-113.jpg',
+        alt: 'Twee medewerkers van de Onderwijs Inkoop Groep aan het werk achter hun beeldschermen',
+        focus: '55% 50%',
       },
     },
     audience: {
@@ -211,9 +211,9 @@ export const LANDINGS: Record<LandingContent['slug'], LandingContent> = {
         'Zowel lokale als landelijke schoonmakers en leveranciers kunnen via het systeem opdrachten aannemen. Zo hebben alle schoonmaakbedrijven gelijke kansen bij uw aanvraag.',
       ],
       photo: {
-        url: '/beeld/whitepapers/oig-081.jpg',
-        alt: 'Team van de Onderwijs Inkoop Groep in een presentatie',
-        focus: '60% 50%',
+        url: '/beeld/whitepapers/oig-118.jpg',
+        alt: 'Adviseurs van de Onderwijs Inkoop Groep in gesprek aan de vergadertafel',
+        focus: '55% 50%',
       },
     },
     audience: {

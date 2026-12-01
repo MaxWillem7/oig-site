@@ -39,7 +39,7 @@ export const STEPS: Step[] = [
   {
     title: 'Implementatie',
     text: 'Na goedkeuring door de bestuurder worden de besparingen geïmplementeerd. Wij verzorgen de volledige implementatie, zodat u volledig ontzorgd wordt. Per inkoopsegment leggen we de inkoopafspraken, inclusief bonussen en looptijden, waar mogelijk opnieuw vast. Pas met uw handtekening onder de nieuwe overeenkomsten liggen deze definitief vast.',
-    photo: { url: foto('079'), alt: "Collega's maken aantekeningen tijdens een bijeenkomst op kantoor", focus: '50% 45%' },
+    photo: { url: foto('122'), alt: 'Adviseurs van de Onderwijs Inkoop Groep in overleg aan de vergadertafel', focus: '50% 55%' },
   },
   {
     title: 'Borging',

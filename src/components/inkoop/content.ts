@@ -110,7 +110,8 @@ export const segments: Segment[] = [
   {
     id: 'papier',
     name: 'Papier',
-    text: 'Wij helpen u aan een passende partij voor papier, tegen een scherp tarief.',
+    text: 'Het juiste papier. Altijd op voorraad en scherp geprijsd.',
+    link: { href: 'https://onderwijspapier.nl/', label: 'Naar onderwijspapier.nl' },
   },
   {
     id: 'sanitair',

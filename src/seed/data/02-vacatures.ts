@@ -168,7 +168,7 @@ export const VACANCIES: Vacancy[] = [
         intro: 'Interesse? Ben jij klaar voor deze mooie uitdaging? Stuur dan je motivatie en CV naar Justin Novák.',
       },
     ],
-    photos: ['vacature-oig-089.jpg', 'vacature-oig-099.jpg', 'vacature-oig-081.jpg'],
+    photos: ['vacature-oig-089.jpg', 'vacature-oig-099.jpg', 'vacature-oig-107.jpg'],
     datePosted: '2024-11-08',
   },
   {
@@ -328,7 +328,7 @@ export const VACANCIES: Vacancy[] = [
       },
     ],
     salary: { min: 3084, max: 4187 },
-    photos: ['vacature-oig-124.jpg', 'vacature-oig-109.jpg', 'vacature-oig-083.jpg'],
+    photos: ['vacature-oig-124.jpg', 'vacature-oig-097.jpg', 'vacature-oig-083.jpg'],
     datePosted: '2025-07-10',
   },
 ]

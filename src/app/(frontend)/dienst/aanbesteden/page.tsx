@@ -90,9 +90,9 @@ export default async function AanbestedenPage() {
         aside={
           <Photo
             img={{
-              url: '/beeld/diensten/oig-081.jpg',
-              alt: 'Medewerkers van de Onderwijs Inkoop Groep luisteren naar een presentatie op kantoor',
-              focus: '62% 50%',
+              url: '/beeld/diensten/oig-106.jpg',
+              alt: 'Twee adviseurs van de Onderwijs Inkoop Groep werken samen in een vergaderruimte',
+              focus: '60% 55%',
             }}
             ratio="1 / 1"
             sizes="(min-width: 1000px) 520px, 100vw"

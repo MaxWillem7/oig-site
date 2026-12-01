@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { ContactSection, CtaBand, FaqSection, PageHero, Photo, SectionHeading } from '@/components/Blocks'
-import { Arrow, Check } from '@/components/Icons'
+import { Arrow, Check, External } from '@/components/Icons'
 import { JsonLd } from '@/components/JsonLd'
 import { SavingsTable } from '@/components/inkoop/SavingsTable'
 import { INKOOP_PATH, SEGMENTEN_PATH, segments } from '@/components/inkoop/content'
@@ -74,11 +74,17 @@ export default async function InkoopsegmentenPage() {
               <article key={seg.id} id={seg.id} className={`card ${s.segKaart}`}>
                 <h3>{seg.name}</h3>
                 <p>{seg.text}</p>
-                {seg.link && (
-                  <Link href={seg.link.href} className={`textlink ${s.onder}`}>
-                    {seg.link.label} <Arrow />
-                  </Link>
-                )}
+                {seg.link &&
+                  (seg.link.href.startsWith('http') ? (
+                    <a href={seg.link.href} target="_blank" rel="noopener" className={`textlink ${s.onder}`}>
+                      {seg.link.label} <External />
+                      <span className="sr-only">(opent in een nieuw tabblad)</span>
+                    </a>
+                  ) : (
+                    <Link href={seg.link.href} className={`textlink ${s.onder}`}>
+                      {seg.link.label} <Arrow />
+                    </Link>
+                  ))}
               </article>
             ))}
           </div>
