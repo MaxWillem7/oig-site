@@ -46,7 +46,7 @@ const mailTekst = (naam: string | null | undefined, link: string, verloopt: Date
 
 /**
  * Maakt een uitnodigingslink (het wachtwoordherstel van Payload, 7 dagen geldig) en mailt die naar de gebruiker.
- * Zonder RESEND_API_KEY gaat er geen mail uit; de beheerder ziet de link dan in het CMS en kan hem zelf doorsturen.
+ * Zonder POSTMARK_SERVER_TOKEN gaat er geen mail uit; de beheerder ziet de link dan in het CMS en kan hem zelf doorsturen.
  * De status wordt bij de gebruiker bewaard (alleen zichtbaar voor beheerders).
  */
 export async function stuurUitnodiging(

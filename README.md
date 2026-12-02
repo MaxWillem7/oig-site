@@ -1,6 +1,6 @@
 # Website Onderwijs Inkoop Groep
 
-Next.js 16 met Payload CMS, Postgres, Vercel Blob en Resend. Vervangt de WordPress-site op onderwijsinkoopgroep.nl.
+Next.js 16 met Payload CMS, Postgres, Vercel Blob en Postmark. Vervangt de WordPress-site op onderwijsinkoopgroep.nl.
 Bouwplan en besluiten: `digital-dudes/docs/plans/2026-11-12-dd-oig-nieuwe-site-bouwplan.md` in de vault van Digital Dudes.
 
 ## Lokaal draaien
@@ -35,11 +35,11 @@ npx tsx tests/mcp.test.mjs   # Claude-koppeling, hele keten
 De build draait `payload migrate`, laadt de startinhoud alleen als de database leeg is, en bouwt dan.
 Nodig als omgevingsvariabelen: `DATABASE_URL` (of `POSTGRES_URL`), `BLOB_READ_WRITE_TOKEN`, `PAYLOAD_SECRET`,
 `NEXT_PUBLIC_SITE_URL` (exact het adres van de site), `CRON_SECRET`, `SEED_ADMIN_EMAIL` en `SEED_ADMIN_PASSWORD`
-(eerste beheerder), later `RESEND_API_KEY`, `RESEND_FROM`, `NEXT_PUBLIC_GTM_ID` en bij livegang `SITE_INDEXABLE=true`.
+(eerste beheerder), later `POSTMARK_SERVER_TOKEN`, `POSTMARK_FROM`, `NEXT_PUBLIC_GTM_ID` en bij livegang `SITE_INDEXABLE=true`.
 Na een wijziging in `src/collections` of `src/globals`: `npm run payload -- migrate:create <naam>`.
 
 Accounts: een beheerder maakt een gebruiker aan met alleen naam, e-mailadres en rol. De gebruiker krijgt een
-uitnodiging (via Resend, 7 dagen geldig) en kiest zelf een wachtwoord; zonder `RESEND_API_KEY` toont het CMS de link
+uitnodiging (via Postmark, 7 dagen geldig) en kiest zelf een wachtwoord; zonder `POSTMARK_SERVER_TOKEN` toont het CMS de link
 om zelf door te sturen. Alleen de eerste beheerder (`SEED_ADMIN_EMAIL`, `SEED_ADMIN_PASSWORD`) krijgt een wachtwoord
 uit de omgeving. Zie `docs/CLAUDE-KOPPELING.md`, "Accounts".
 

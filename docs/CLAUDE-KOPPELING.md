@@ -151,7 +151,7 @@ vanzelf; op Vercel via een migratie (`npx payload migrate:create`, daarna draait
 - **Iemand toegang geven:** log in als beheerder, kies **Gebruikers** en **Nieuw aanmaken**. Vul alleen naam,
   e-mailadres en rol in; een wachtwoord kiest u niet. Na opslaan krijgt de persoon een uitnodiging per e-mail met een
   link om zelf een wachtwoord te kiezen (7 dagen geldig, één keer te gebruiken). Daarna is hij direct ingelogd.
-- De link staat ook bij de gebruiker in het CMS, met een kopieerknop. Zolang er geen `RESEND_API_KEY` is (zoals op de
+- De link staat ook bij de gebruiker in het CMS, met een kopieerknop. Zolang er geen `POSTMARK_SERVER_TOKEN` is (zoals op de
   preview), gaat er geen mail uit en meldt het CMS dat; stuur de link dan zelf door.
 - **Verlopen of kwijt?** Open de gebruiker en kies **Uitnodiging opnieuw sturen** (alleen beheerders). De oude link
   vervalt dan.

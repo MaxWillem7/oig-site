@@ -1,26 +1,34 @@
-/** Stuurt een melding via Resend. Zonder RESEND_API_KEY: niets versturen, status teruggeven. */
+/** Stuurt een melding via Postmark. Zonder POSTMARK_SERVER_TOKEN: niets versturen, status teruggeven. */
 export async function sendNotification(opts: {
   to: string[]
   subject: string
   text: string
   replyTo?: string
 }): Promise<string> {
-  const key = process.env.RESEND_API_KEY
-  if (!key) return 'niet verstuurd: RESEND_API_KEY ontbreekt'
+  const token = process.env.POSTMARK_SERVER_TOKEN
+  if (!token) return 'niet verstuurd: POSTMARK_SERVER_TOKEN ontbreekt'
   if (opts.to.length === 0) return 'niet verstuurd: geen ontvanger ingesteld'
   try {
-    const res = await fetch('https://api.resend.com/emails', {
+    const res = await fetch('https://api.postmarkapp.com/email', {
       method: 'POST',
-      headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
+      headers: {
+        'X-Postmark-Server-Token': token,
+        Accept: 'application/json',
+        'Content-Type': 'application/json',
+      },
       body: JSON.stringify({
-        from: process.env.RESEND_FROM || 'OIG website <onboarding@resend.dev>',
-        to: opts.to,
-        subject: opts.subject,
-        text: opts.text,
-        reply_to: opts.replyTo,
+        From: process.env.POSTMARK_FROM || 'Onderwijs Inkoop Groep <info@onderwijsinkoopgroep.nl>',
+        To: opts.to.join(', '),
+        Subject: opts.subject,
+        TextBody: opts.text,
+        ReplyTo: opts.replyTo,
+        MessageStream: process.env.POSTMARK_MESSAGE_STREAM || 'outbound',
       }),
     })
-    if (!res.ok) return `fout ${res.status}: ${(await res.text()).slice(0, 200)}`
+    const body = (await res.json().catch(() => null)) as { ErrorCode?: number; Message?: string } | null
+    if (!res.ok || (body?.ErrorCode ?? 0) !== 0) {
+      return `fout ${res.status}${body?.ErrorCode ? ` (code ${body.ErrorCode})` : ''}: ${(body?.Message ?? '').slice(0, 200)}`
+    }
     return `verstuurd naar ${opts.to.join(', ')}`
   } catch (e) {
     return `fout: ${(e as Error).message}`
