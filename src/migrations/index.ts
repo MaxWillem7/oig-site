@@ -6,6 +6,7 @@ import * as migration_20261119_083000_vacatures_gelijk_aan_live from './20261119
 import * as migration_20261119_084638_gebruiker_uitnodiging from './20261119_084638_gebruiker_uitnodiging';
 import * as migration_20261119_143523_zorgtegel_home from './20261119_143523_zorgtegel_home';
 import * as migration_20261119_143600_team_titels_foto_stijn from './20261119_143600_team_titels_foto_stijn';
+import * as migration_20261202_090000_team_home_noah from './20261202_090000_team_home_noah';
 
 export const migrations = [
   {
@@ -47,5 +48,10 @@ export const migrations = [
     up: migration_20261119_143600_team_titels_foto_stijn.up,
     down: migration_20261119_143600_team_titels_foto_stijn.down,
     name: '20261119_143600_team_titels_foto_stijn',
+  },
+  {
+    up: migration_20261202_090000_team_home_noah.up,
+    down: migration_20261202_090000_team_home_noah.down,
+    name: '20261202_090000_team_home_noah',
   },
 ];

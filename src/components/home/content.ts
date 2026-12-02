@@ -102,7 +102,7 @@ export const STEPS = [
   { title: 'Onderhandeling', text: 'Wij gaan voor u in gesprek met leveranciers' },
   { title: 'Rapportage', text: 'Kort en bondig, met een voorstel' },
   { title: 'Implementatie', text: 'Na uw goedkeuring verzorgen wij alles' },
-  { title: 'Borging', text: 'Contracten, indexatie en einddata in de gaten' },
+  { title: 'Borging', text: 'Contracten, indexatie en einddata bewaakt' },
 ] as const
 
 // Citaten van de live site: alleen ingekort (hele zinnen weggelaten), niet herschreven.

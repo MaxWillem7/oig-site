@@ -59,14 +59,6 @@ export const REFERENTIES: Referentie[] = [
     'vco.svg',
   ),
   r(
-    'Kennis van de markt en breed aanbod van diensten neemt veel werk uit handen',
-    'De OIG is onze partner voor een aantal inkooptrajecten zoals ICT devices via een Dynamisch Aankoop Systeem en het Onderwijs Leermiddelen Pakket via een aanbesteding. Met de kennis van de markt en het brede aanbod aan diensten neemt de OIG ons veel werk uit handen.',
-    'Martijn van Dijk',
-    'Coördinator contracten',
-    'Stichting Prisma Almere',
-    'prisma.svg',
-  ),
-  r(
     'De persoonlijke maar professionele en adequate aanpak zorgen voor het behalen van gezamenlijke doelen',
     'De OIG is voor mij een betrouwbare partner die goed begrijpt wat er speelt in het onderwijs en zich inzet voor de beste oplossingen. De transparantie en persoonlijke benadering maken het verschil.',
     'Irene Verbeet',
