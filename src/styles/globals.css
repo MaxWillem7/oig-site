@@ -604,12 +604,13 @@ select {
 /*
  * Telefoon en tablet: tekstlinks, telefoonnummers, mailadressen en de links in de footer krijgen een groter
  * tikvlak (ongeveer 44px hoog). De ruimte komt uit opvulling met een even grote negatieve marge, zodat de
- * opmaak zelf niet verschuift.
+ * opmaak zelf niet verschuift. Knoppen (.btn) vallen erbuiten: die zijn al groot genoeg en zouden door de
+ * negatieve marge over elkaar schuiven (belknop en mailknop op /contact).
  */
 @media (pointer: coarse), (max-width: 700px) {
   .textlink,
-  :where(main, footer) a:where([href^='tel:'], [href^='mailto:']),
-  main a:where([class*='extern'], [class*='route'], [class*='contactSite']),
+  :where(main, footer) a:where([href^='tel:'], [href^='mailto:']):not(.btn),
+  main a:where([class*='extern'], [class*='route'], [class*='contactSite']):not(.btn),
   footer :where(ul a, ul button),
   main summary {
     /* !important: dit moet ook winnen van de opvulling in de opmaak van losse pagina's */
