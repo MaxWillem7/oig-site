@@ -22,6 +22,7 @@ import { Whitepapers } from './collections/Whitepapers'
 import { globals } from './globals'
 import { SUPABASE_CA } from './lib/storage/supabase-ca'
 import { oigBlobStorage } from './lib/storage/vercelBlob'
+import { postmarkAdapter } from './lib/forms/mail'
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
@@ -99,6 +100,8 @@ export default buildConfig({
   collections: [Team, Vacancies, PremiumTables, Faqs, Whitepapers, Pages, Media, Documents, Submissions, Applications, Users, OAuthClients, OAuthTokens],
   globals,
   editor: lexicalEditor(),
+  // Mail van Payload zelf (wachtwoord vergeten) via Postmark. Zonder POSTMARK_SERVER_TOKEN schrijft Payload naar de log.
+  ...(process.env.POSTMARK_SERVER_TOKEN ? { email: postmarkAdapter } : {}),
   secret: process.env.PAYLOAD_SECRET || '',
   typescript: { outputFile: path.resolve(dirname, 'payload-types.ts') },
   db: postgresAdapter({
