@@ -28,6 +28,8 @@ export type LandingContent = {
   chapters: string[]
   form: { title: string }
   quote: {
+    /** Tijdelijk verbergen zonder de inhoud te verwijderen */
+    hidden?: boolean
     text: string
     name: string
     role: string
@@ -80,7 +82,8 @@ export const LANDINGS: Record<LandingContent['slug'], LandingContent> = {
       },
     },
     audience: {
-      title: 'Voor schoolbesturen in het primair en voortgezet onderwijs die een print- of kopieercontract afsluiten of verlengen',
+      title:
+        'Voor schoolbesturen in het primair en voortgezet onderwijs die een print- of kopieercontract afsluiten of verlengen',
       points: [
         'U staat op het punt een nieuwe overeenkomst af te sluiten',
         'Uw huidige contract loopt af en u wilt op tijd opzeggen',
@@ -101,7 +104,12 @@ export const LANDINGS: Record<LandingContent['slug'], LandingContent> = {
       text: 'Ze nemen de tijd om mee te denken en zorgen voor goed advies. (...) Ze maken goede overwegingen in prijs/kwaliteit en bieden zo mooie oplossingen aan.',
       name: 'Dirk Jansen',
       role: 'Bovenschools ICT-er, IKC De Wijssel (Essentius)',
-      logo: { url: '/beeld/whitepapers/logo-essentius.png', alt: 'Logo Essentius', width: 396, height: 130 },
+      logo: {
+        url: '/beeld/whitepapers/logo-essentius.png',
+        alt: 'Logo Essentius',
+        width: 396,
+        height: 130,
+      },
     },
   },
 
@@ -163,6 +171,8 @@ export const LANDINGS: Record<LandingContent['slug'], LandingContent> = {
     ],
     form: { title: 'Ontvang de whitepaper over schoolmeubilair' },
     quote: {
+      // Verborgen: Stichting Prisma Almere heeft opgezegd (dec 2026). Vervangen door een nieuw citaat.
+      hidden: true,
       text: 'De OIG is onze partner voor een aantal inkooptrajecten zoals ICT devices via een Dynamisch Aankoop Systeem (...). Met de kennis van de markt en het brede aanbod aan diensten neemt de OIG ons veel werk uit handen.',
       name: 'Martijn van Dijk',
       role: 'Coördinator contracten, Stichting Prisma Almere',
@@ -217,7 +227,8 @@ export const LANDINGS: Record<LandingContent['slug'], LandingContent> = {
       },
     },
     audience: {
-      title: 'Voor schoolbesturen in het primair en voortgezet onderwijs die hun schoonmaak (opnieuw) willen aanbesteden',
+      title:
+        'Voor schoolbesturen in het primair en voortgezet onderwijs die hun schoonmaak (opnieuw) willen aanbesteden',
       points: [
         'U wilt zaken doen met lokale schoonmaakbedrijven, maar moet Europees aanbesteden',
         'U wilt dat elke school inspraak heeft in de keuze van het schoonmaakbedrijf',
@@ -241,7 +252,12 @@ export const LANDINGS: Record<LandingContent['slug'], LandingContent> = {
       text: 'Door de collectieve inkoopkracht van de OIG worden steeds gunstige voorwaarden en lagere prijzen gerealiseerd. De samenwerking is goed en transparant.',
       name: 'Marc Verleun',
       role: 'Beleidsadviseur, Stichting Alterius',
-      logo: { url: '/beeld/whitepapers/logo-alterius.png', alt: 'Logo Stichting Alterius', width: 205, height: 85 },
+      logo: {
+        url: '/beeld/whitepapers/logo-alterius.png',
+        alt: 'Logo Stichting Alterius',
+        width: 205,
+        height: 85,
+      },
     },
   },
 }
@@ -263,7 +279,10 @@ export const OVERVIEW: OverviewCard[] = [
     title: 'Schoonmaakdiensten aanbesteden',
     text: 'Inzicht in de kosten, toegang tot kwalitatief uitstekende bedrijven en het eigen Dynamisch Aankoopsysteem (DAS) voor schoonmaak.',
     linkLabel: 'Naar de whitepaper schoonmaak',
-    cover: { url: '/beeld/whitepapers/cover-schoonmaak.jpg', alt: 'Voorkant whitepaper schoonmaak aanbesteden' },
+    cover: {
+      url: '/beeld/whitepapers/cover-schoonmaak.jpg',
+      alt: 'Voorkant whitepaper schoonmaak aanbesteden',
+    },
   },
   {
     path: '/lp/meubilair/',
@@ -271,7 +290,10 @@ export const OVERVIEW: OverviewCard[] = [
     title: 'In zeven stappen schoolmeubilair aanschaffen',
     text: 'Een Dynamisch Aankoopsysteem voor rechtmatige en efficiënte inkoop van meubilair. Alle toonaangevende leveranciers zijn aangesloten.',
     linkLabel: 'Naar de whitepaper meubilair',
-    cover: { url: '/beeld/whitepapers/cover-meubilair.jpg', alt: 'Voorkant whitepaper schoolmeubilair aanschaffen' },
+    cover: {
+      url: '/beeld/whitepapers/cover-meubilair.jpg',
+      alt: 'Voorkant whitepaper schoolmeubilair aanschaffen',
+    },
   },
   {
     path: '/fietsplan-onderwijs/',
@@ -279,7 +301,10 @@ export const OVERVIEW: OverviewCard[] = [
     title: 'Leasefiets: duurzaam vervoer voor uw medewerkers',
     text: 'Met de leasefietsregeling leaset u eenvoudig en voordelig fietsen voor uw medewerkers. U bepaalt zelf de looptijd.',
     linkLabel: 'Naar de whitepaper leasefiets',
-    cover: { url: '/beeld/whitepapers/cover-leasefiets.jpg', alt: 'Voorkant whitepaper leasefiets' },
+    cover: {
+      url: '/beeld/whitepapers/cover-leasefiets.jpg',
+      alt: 'Voorkant whitepaper leasefiets',
+    },
   },
   {
     path: '/lp/kopieerapparaat/',

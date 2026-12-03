@@ -104,12 +104,7 @@ export async function WhitepaperLanding({ lp }: { lp: LandingContent }) {
                 {p}
               </p>
             ))}
-            <Photo
-              img={lp.summary.photo}
-              ratio="16 / 9"
-              sizes="(min-width: 1000px) 660px, 100vw"
-              className={s.foto}
-            />
+            <Photo img={lp.summary.photo} ratio="16 / 9" sizes="(min-width: 1000px) 660px, 100vw" className={s.foto} />
           </div>
           <div className={s.zijkant}>
             <div className={s.vlak}>
@@ -162,28 +157,30 @@ export async function WhitepaperLanding({ lp }: { lp: LandingContent }) {
 
       <section className="section section--creme">
         <div className={`container ${s.ervaring}`}>
-          <figure className={`stack ${s.citaat}`}>
-            <p className="kicker">Ervaring</p>
-            <h2 className="sr-only">Ervaring van een schoolbestuur</h2>
-            <blockquote>
-              <p>“{lp.quote.text}”</p>
-            </blockquote>
-            <figcaption className={s.afzender}>
-              <span className={s.logo}>
-                <Image
-                  src={lp.quote.logo.url}
-                  alt={lp.quote.logo.alt}
-                  width={lp.quote.logo.width}
-                  height={lp.quote.logo.height}
-                  unoptimized
-                />
-              </span>
-              <span className={s.naam}>
-                <strong>{lp.quote.name}</strong>
-                <span>{lp.quote.role}</span>
-              </span>
-            </figcaption>
-          </figure>
+          {!lp.quote.hidden && (
+            <figure className={`stack ${s.citaat}`}>
+              <p className="kicker">Ervaring</p>
+              <h2 className="sr-only">Ervaring van een schoolbestuur</h2>
+              <blockquote>
+                <p>“{lp.quote.text}”</p>
+              </blockquote>
+              <figcaption className={s.afzender}>
+                <span className={s.logo}>
+                  <Image
+                    src={lp.quote.logo.url}
+                    alt={lp.quote.logo.alt}
+                    width={lp.quote.logo.width}
+                    height={lp.quote.logo.height}
+                    unoptimized
+                  />
+                </span>
+                <span className={s.naam}>
+                  <strong>{lp.quote.name}</strong>
+                  <span>{lp.quote.role}</span>
+                </span>
+              </figcaption>
+            </figure>
+          )}
           <dl className={s.cijfers}>
             {cijfers.map((c) => (
               <div key={c.label}>

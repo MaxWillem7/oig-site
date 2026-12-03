@@ -79,8 +79,8 @@ export default async function OndersteuningInkoopPage() {
           <div className={s.kopRij}>
             <SectionHeading kicker="Wat wij doen" title="Bespaar tijd en geld bij elke inkoop" />
             <p>
-              Ons team begeleidt en adviseert schoolbesturen in het primair en voortgezet onderwijs om de inkoopkosten te verlagen
-              en de efficiëntie te verbeteren.
+              Ons team begeleidt en adviseert schoolbesturen in het primair en voortgezet onderwijs om de inkoopkosten
+              te verlagen en de efficiëntie te verbeteren.
             </p>
           </div>
           <div className="grid-3">
@@ -100,8 +100,8 @@ export default async function OndersteuningInkoopPage() {
               </span>
               <h3>Ervaring in inkoopmanagement</h3>
               <p>
-                Wij gaan voor u in gesprek met de leveranciers, onderzoeken welke ruimte er is en verzorgen de
-                volledige implementatie, zodat u volledig ontzorgd wordt.
+                Wij gaan voor u in gesprek met de leveranciers, onderzoeken welke ruimte er is en verzorgen de volledige
+                implementatie, zodat u volledig ontzorgd wordt.
               </p>
             </article>
             <article className={`card ${s.kaart}`}>
@@ -196,28 +196,31 @@ export default async function OndersteuningInkoopPage() {
       {/* Bewijs en aanpak */}
       <section className="section">
         <div className={`container ${s.bewijs}`}>
-          <figure className={s.citaat}>
-            <p className="kicker">Ervaringen</p>
-            <blockquote>
-              “De OIG is onze partner voor een aantal inkooptrajecten zoals ICT devices via een Dynamisch Aankoop
-              Systeem en het Onderwijs Leermiddelen Pakket via een aanbesteding. Met de kennis van de markt en het
-              brede aanbod aan diensten neemt de OIG ons veel werk uit handen.”
-            </blockquote>
-            <figcaption>
-              <Image
-                src="/beeld/inkoop/prisma-almere-logo.svg"
-                alt="Logo Stichting Prisma Almere"
-                width={112}
-                height={56}
-                unoptimized
-                className={s.logo}
-              />
-              <span className={s.naam}>
-                <strong>Martijn van Dijk</strong>
-                Coördinator contracten, Stichting Prisma Almere
-              </span>
-            </figcaption>
-          </figure>
+          {/* Verborgen: Stichting Prisma Almere heeft opgezegd (dec 2026). Vervangen door een nieuw citaat. */}
+          {false && (
+            <figure className={s.citaat}>
+              <p className="kicker">Ervaringen</p>
+              <blockquote>
+                “De OIG is onze partner voor een aantal inkooptrajecten zoals ICT devices via een Dynamisch Aankoop
+                Systeem en het Onderwijs Leermiddelen Pakket via een aanbesteding. Met de kennis van de markt en het
+                brede aanbod aan diensten neemt de OIG ons veel werk uit handen.”
+              </blockquote>
+              <figcaption>
+                <Image
+                  src="/beeld/inkoop/prisma-almere-logo.svg"
+                  alt="Logo Stichting Prisma Almere"
+                  width={112}
+                  height={56}
+                  unoptimized
+                  className={s.logo}
+                />
+                <span className={s.naam}>
+                  <strong>Martijn van Dijk</strong>
+                  Coördinator contracten, Stichting Prisma Almere
+                </span>
+              </figcaption>
+            </figure>
+          )}
           <aside className={`card ${s.werkwijze}`}>
             <span className="icon-tile icon-tile--wit">
               <ListChecks aria-hidden />

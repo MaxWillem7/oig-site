@@ -1,15 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import {
-  Bike,
-  CircleEuro,
-  ClipboardList,
-  FileCheck,
-  FileText,
-  Heart,
-  ShieldCheck,
-  ShoppingCart,
-} from 'lucide-react'
+import { Bike, CircleEuro, ClipboardList, FileCheck, FileText, Heart, ShieldCheck, ShoppingCart } from 'lucide-react'
 import type { ReactNode } from 'react'
 import { Avatar, CtaBand, Photo } from '@/components/Blocks'
 import { Arrow, External } from '@/components/Icons'
@@ -36,15 +27,7 @@ const TILE_TONE = {
 const ICON_TONE = { groen: 'icon-tile--groen', creme: '', blauw: 'icon-tile--blauw' } as const
 
 /** Kop van een sectie met rechts een korte inleiding of een link. */
-function Head({
-  kicker,
-  title,
-  children,
-}: {
-  kicker: string
-  title: ReactNode
-  children?: ReactNode
-}) {
+function Head({ kicker, title, children }: { kicker: string; title: ReactNode; children?: ReactNode }) {
   return (
     <div className={s.head}>
       <div className={`stack ${s.headText}`}>
@@ -57,19 +40,17 @@ function Head({
 }
 
 export async function Home() {
-  const [{ figures, insurance }, team, vacancies] = await Promise.all([
-    getSettings(),
-    getTeam(),
-    getVacancies(),
-  ])
+  const [{ figures, insurance }, team, vacancies] = await Promise.all([getSettings(), getTeam(), getVacancies()])
 
   // De pagina wordt elke vijf minuten opnieuw opgebouwd (revalidate in page.tsx), dus de tegel wisselt vanzelf op
   // de eerste en de dag na de laatste dag van de periode.
-  const zorgseizoen =
-    insurance.homeTile && inSeason(new Date(), insurance.homeTileFrom, insurance.homeTileUntil)
+  const zorgseizoen = insurance.homeTile && inSeason(new Date(), insurance.homeTileFrom, insurance.homeTileUntil)
   const tiles = HERO_TILES.map((t) =>
     zorgseizoen && t.key === 'subsidiedesk'
-      ? { ...INSURANCE_TILE, text: `${figures.insuranceDiscount.replace(/^t/, 'T')} korting voor uw personeel` }
+      ? {
+          ...INSURANCE_TILE,
+          text: `${figures.insuranceDiscount.replace(/^t/, 'T')} korting voor uw personeel`,
+        }
       : t,
   )
 
@@ -87,9 +68,8 @@ export async function Home() {
               Meer budget voor het <span className="wordblock">onderwijs</span>
             </h1>
             <p className="lead">
-              De Onderwijs Inkoop Groep neemt schoolbesturen het inkoopwerk uit handen: van
-              inkoopscan en (Europese) aanbesteding tot contractbeheer. Zo houdt u meer budget over
-              voor leerkrachten, boeken en goed onderwijs.
+              De Onderwijs Inkoop Groep neemt schoolbesturen het inkoopwerk uit handen: van inkoopscan en (Europese)
+              aanbesteding tot contractbeheer. Zo houdt u meer budget over voor leerkrachten, boeken en goed onderwijs.
             </p>
             <div className="btn-rij">
               <Link href="/contact/" className="btn btn--primair">
@@ -150,9 +130,7 @@ export async function Home() {
       <section className="section section--creme">
         <div className="container">
           <Head kicker="Diensten" title="Alles wat uw bestuur inkoopt, onder één dak">
-            <p className="zacht">
-              Van inkoopscan tot contractbeheer. U kiest zelf welke diensten u inzet.
-            </p>
+            <p className="zacht">Van inkoopscan tot contractbeheer. U kiest zelf welke diensten u inzet.</p>
           </Head>
           <ul className={`grid-3 ${s.services}`}>
             {SERVICES.map((d) => {
@@ -181,10 +159,9 @@ export async function Home() {
             <p className="kicker">Het collectief</p>
             <h2 className="h2">Krachtig inkopen, meer budget voor het onderwijs</h2>
             <p>
-              Al {figures.years} helpt de Onderwijs Inkoop Groep scholen in het primair en voortgezet onderwijs
-              met besparen. Het resultaat: minder geld dat uit het onderwijs stroomt, dus meer
-              budget voor leerkrachten, boeken, schoolpleinen en alles wat nodig is voor beter
-              onderwijs.
+              Al {figures.years} helpt de Onderwijs Inkoop Groep scholen in het primair en voortgezet onderwijs met
+              besparen. Het resultaat: minder geld dat uit het onderwijs stroomt, dus meer budget voor leerkrachten,
+              boeken, schoolpleinen en alles wat nodig is voor beter onderwijs.
             </p>
           </div>
           <dl className={s.stats}>
@@ -240,26 +217,23 @@ export async function Home() {
             <h2 className="h2">{figures.schools} scholen gingen u voor</h2>
           </div>
           <div className={s.quotes}>
-            <figure className={s.mainQuote}>
-              <blockquote>
-                <p>“{MAIN_QUOTE.text}”</p>
-              </blockquote>
-              <figcaption>
-                <span className={s.quoteLogo}>
-                  <Image
-                    src={MAIN_QUOTE.logo.url}
-                    alt={MAIN_QUOTE.logo.alt}
-                    width={96}
-                    height={48}
-                    unoptimized
-                  />
-                </span>
-                <span className={s.quoteBy}>
-                  <strong>{MAIN_QUOTE.name}</strong>
-                  <span>{MAIN_QUOTE.role}</span>
-                </span>
-              </figcaption>
-            </figure>
+            {/* Verborgen: Stichting Prisma Almere heeft opgezegd (dec 2026). Vervangen door een nieuw citaat. */}
+            {false && (
+              <figure className={s.mainQuote}>
+                <blockquote>
+                  <p>“{MAIN_QUOTE.text}”</p>
+                </blockquote>
+                <figcaption>
+                  <span className={s.quoteLogo}>
+                    <Image src={MAIN_QUOTE.logo.url} alt={MAIN_QUOTE.logo.alt} width={96} height={48} unoptimized />
+                  </span>
+                  <span className={s.quoteBy}>
+                    <strong>{MAIN_QUOTE.name}</strong>
+                    <span>{MAIN_QUOTE.role}</span>
+                  </span>
+                </figcaption>
+              </figure>
+            )}
             <div className={s.sideQuotes}>
               {SIDE_QUOTES.map((q) => (
                 <figure key={q.by} className={s.sideQuote}>
@@ -293,8 +267,8 @@ export async function Home() {
               <div className={s.perkBody}>
                 <h3>Collectieve zorgverzekering</h3>
                 <p>
-                  {figures.insuranceDiscount.replace(/^t/, 'T')} korting op de aanvullende
-                  verzekering. In veel gevallen is overstappen niet nodig.
+                  {figures.insuranceDiscount.replace(/^t/, 'T')} korting op de aanvullende verzekering. In veel gevallen
+                  is overstappen niet nodig.
                 </p>
                 <Link href="/dienst/verzekeringen/#premies" className="textlink">
                   Bekijk de premies {insurance.year} <Arrow />
@@ -308,8 +282,7 @@ export async function Home() {
               <div className={s.perkBody}>
                 <h3>Fietsplan en leasefiets</h3>
                 <p>
-                  Een fiets van de zaak voor uw medewerkers: een duurzaam en gezond alternatief voor
-                  woon-werkverkeer.
+                  Een fiets van de zaak voor uw medewerkers: een duurzaam en gezond alternatief voor woon-werkverkeer.
                 </p>
                 <Link href="/fietsplan-onderwijs/" className="textlink">
                   Zo werkt het fietsplan <Arrow />
@@ -323,12 +296,7 @@ export async function Home() {
               <div className={s.perkBody}>
                 <h3>Onderwijspapier</h3>
                 <p>Bestel voordelig en eenvoudig papier voor uw scholen op onderwijspapier.nl.</p>
-                <a
-                  href="https://onderwijspapier.nl/"
-                  target="_blank"
-                  rel="noopener"
-                  className="textlink"
-                >
+                <a href="https://onderwijspapier.nl/" target="_blank" rel="noopener" className="textlink">
                   Naar onderwijspapier.nl <External />
                   <span className="sr-only">(opent in een nieuw tabblad)</span>
                 </a>
@@ -346,8 +314,8 @@ export async function Home() {
               <p className="kicker">Team</p>
               <h2 className={s.cardTitle}>Wie wij zijn</h2>
               <p className="zacht">
-                Inkoopadviseurs, aanbestedingsspecialisten, contractbeheerders en
-                dossierspecialisten. Maak kennis met de mensen van de Onderwijs Inkoop Groep.
+                Inkoopadviseurs, aanbestedingsspecialisten, contractbeheerders en dossierspecialisten. Maak kennis met
+                de mensen van de Onderwijs Inkoop Groep.
               </p>
             </div>
             {faces.length > 0 ? (

@@ -119,8 +119,8 @@ export default async function AanbestedenPage() {
               graag voor u uit handen.
             </p>
             <VoorWie>
-              Schoolbesturen in het primair en voortgezet onderwijs die een aanbesteding rechtmatig willen laten verlopen en het werk
-              uit handen willen geven.
+              Schoolbesturen in het primair en voortgezet onderwijs die een aanbesteding rechtmatig willen laten
+              verlopen en het werk uit handen willen geven.
             </VoorWie>
           </div>
           <ul className={s.raster2}>
@@ -156,7 +156,10 @@ export default async function AanbestedenPage() {
           <div className={`stack ${s.praktijkTekst}`}>
             <p className="kicker">Uit de praktijk</p>
             <h2 className="h2">Aanbesteding van leermiddelen en ICT</h2>
-            <p className="lead">Twee inkooptrajecten waarvoor Stichting Prisma Almere met de OIG samenwerkt.</p>
+            {/* Verborgen: Stichting Prisma Almere heeft opgezegd (dec 2026). Vervangen door nieuwe inhoud. */}
+            {false && (
+              <p className="lead">Twee inkooptrajecten waarvoor Stichting Prisma Almere met de OIG samenwerkt.</p>
+            )}
             <ul className={s.voorbeelden}>
               <li className={s.voorbeeld}>
                 <span className="icon-tile icon-tile--wit icon-tile--blauw">
@@ -179,19 +182,22 @@ export default async function AanbestedenPage() {
             </ul>
           </div>
           <div className={s.citaten}>
-            <figure>
-              <blockquote>
-                <p>
-                  “De OIG is onze partner voor een aantal inkooptrajecten zoals ICT devices via een Dynamisch Aankoop
-                  Systeem en het Onderwijs Leermiddelen Pakket via een aanbesteding. Met de kennis van de markt en het
-                  brede aanbod aan diensten neemt de OIG ons veel werk uit handen.”
-                </p>
-              </blockquote>
-              <figcaption>
-                <strong>Martijn van Dijk</strong>
-                Coördinator contracten, Stichting Prisma Almere
-              </figcaption>
-            </figure>
+            {/* Verborgen: Stichting Prisma Almere heeft opgezegd (dec 2026). Vervangen door een nieuw citaat. */}
+            {false && (
+              <figure>
+                <blockquote>
+                  <p>
+                    “De OIG is onze partner voor een aantal inkooptrajecten zoals ICT devices via een Dynamisch Aankoop
+                    Systeem en het Onderwijs Leermiddelen Pakket via een aanbesteding. Met de kennis van de markt en het
+                    brede aanbod aan diensten neemt de OIG ons veel werk uit handen.”
+                  </p>
+                </blockquote>
+                <figcaption>
+                  <strong>Martijn van Dijk</strong>
+                  Coördinator contracten, Stichting Prisma Almere
+                </figcaption>
+              </figure>
+            )}
             <figure>
               <blockquote>
                 <p>“Inkopen, zeker als het Europees moet, blijft een taaie klus, maar OIG loodst ons er doorheen!”</p>
